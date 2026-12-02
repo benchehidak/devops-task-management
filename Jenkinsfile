@@ -1,4 +1,5 @@
 // on va écrire le code du jenkinsfile pour définir le pipeline CI/CD 
+//verify automatic webhook trigger
 pipeline {
     agent {
         label 'java'
